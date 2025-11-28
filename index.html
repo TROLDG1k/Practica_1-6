@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <script src="index.js"></script>
+    <title>хых</title>
+</head>
+<body>
+    <h1>Задания с 1 по 6</h1>
+
+    <div class="task">
+        <h2>1. Реализация логических операций</h2>
+        <p>Введите два логических значения (true/false):</p>
+        <input type="text" id="bool1" placeholder="true" value="true">
+        <input type="text" id="bool2" placeholder="false" value="false">
+        <button onclick="performLogicalOperations()">Выполнить операции</button>
+        <div id="logicalResults" class="result"></div>
+    </div>
+
+    <div class="task">
+        <h2>2. Построение таблиц истинности</h2>
+        <p>Введите логическое выражение с переменными p и q</p>
+        <input type="text" id="logicalExpr" placeholder="p && q" value="p && q">
+        <button onclick="generateTruthTable()">Построить таблицу</button>
+        <div id="truthTable"></div>
+    </div>
+
+    <div class="task">
+        <h2>3. Проверка логических выражений</h2>
+        <p>Введите логическое выражение с переменными p и q:</p>
+        <input type="text" id="checkExpr" placeholder="p || !p" value="p || !p">
+        <button onclick="checkExpression()">Проверить выражение</button>
+        <div id="expressionResult" class="result"></div>
+    </div>
+
+    <div class="task">
+        <h2>4. Бинарный поиск</h2>
+        <p>Сгенерировать массив и выполнить бинарный поиск:</p>
+        <button onclick="generateArray()">Сгенерировать массив</button>
+        <input type="number" id="searchValue" placeholder="Значение для поиска">
+        <button onclick="performBinarySearch()">Выполнить поиск</button>
+        <div id="arrayDisplay" class="result"></div>
+        <div id="searchResult" class="result"></div>
+    </div>
+
+    <div class="task">
+        <h2>5. Поиск подстроки (Бойер-Мур)</h2>
+        <p>Введите текст и подстроку для поиска:</p>
+        <textarea id="textInput" rows="3" cols="50" placeholder="Введите текст здесь...">Это пример текста для поиска подстроки</textarea><br>
+        <input type="text" id="patternInput" placeholder="Подстрока для поиска" value="пример">
+        <label><input type="checkbox" id="caseSensitive"> Чувствительность к регистру</label><br>
+        <button onclick="searchSubstring()">Найти подстроку</button>
+        <div id="substringResult" class="result"></div>
+    </div>
+
+    <div class="task">
+        <h2>6. Решение Судоку</h2>
+        <p>Введите начальное состояние Судоку (0 для пустых клеток):</p>
+        <div id="sudokuContainer"></div>
+        <button onclick="solveSudoku()">Решить Судоку</button>
+        <button onclick="clearSudoku()">Очистить</button>
+        <div id="sudokuResult" class="result"></div>
+    </div>
+</body>
+</html>
